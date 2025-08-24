@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Android Studio/IDE
+.idea/
+*.iml
+.DS_Store
+.settings/
+.vscode/
+
+# Local config
+local.properties
+
+# NDK/External builds
+.cxx/
+.externalNativeBuild/
+
+# Captures
+captures/
+
+# Signing files (if any)
+*.jks
+*.keystore
